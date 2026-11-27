@@ -10,8 +10,8 @@ import com.example.multiverso.domain.model.SampleModel
 object SampleMapper {
     fun mapToDomain(dto: SampleDto): SampleModel {
         return SampleModel(
-            id = dto.id.orEmpty(),
-            name = dto.name.orEmpty()
+            id = dto.id ?: "",
+            name = dto.name ?: ""
         )
     }
 }
